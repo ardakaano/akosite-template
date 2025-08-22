@@ -1,0 +1,2 @@
+google.com, pub-8097700916581170, DIRECT, f08c47fec0942fa0 
+yandex.com, 310985637, DIRECT 
